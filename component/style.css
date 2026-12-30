@@ -19,8 +19,18 @@ lifelog-visual[data-type=distribution] { container: composition / inline-size; }
   .ll-ring { grid-template-columns: minmax(12rem,26%) minmax(0,1fr); gap:2.4rem; }
   .ll-strip .ll-share-key { grid-template-columns:repeat(2,minmax(0,1fr)); }
 }
-@container composition (min-width:56rem) {
+@container composition (min-width:40rem) {
   .ll-ring .ll-share-key { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .ll-ring .ll-share-item { min-height:4.7rem; }
+}
+@container composition (min-width:40rem) and (max-width:57rem) {
+  .ll-ring { gap:1.6rem; }
+  .ll-ring .ll-share-key { column-gap:1.6rem; }
+  .ll-ring .ll-share-item { grid-template-columns:minmax(0,1fr) auto; row-gap:0; }
+  .ll-ring .ll-share-label { grid-column:1/-1; }
+  .ll-ring .ll-share-count { padding-inline-start:1.6rem; }
+}
+@container composition (min-width:48rem) {
   .ll-strip .ll-share-key { grid-template-columns:repeat(4,minmax(0,1fr)); gap:1.2rem 2.4rem; }
   .ll-strip .ll-share-item { grid-template-columns:auto 1fr; row-gap:.4rem; }
   .ll-strip .ll-share-label { grid-column:1/-1; }
