@@ -1,0 +1,10 @@
+type: custom-api
+title: 分类占比
+url: ${SUMMARY_URL}
+cache: 15m
+options:
+  distributionPath: distribution
+  shape: ring
+  center: 合计
+template: |
+  $include: ../components/public/distribution.txt
